@@ -1,16 +1,17 @@
 import 'package:flutter/material.dart';
+import 'package:google_fonts/google_fonts.dart';
 
 void main() {
   runApp(
-    const Center(
-      child: Text(
-        'Hello my first flutter app! This app is great!!! I have built this!!!',
-        textDirection: TextDirection.ltr,
-        style: TextStyle(
-          fontWeight: FontWeight.bold,
-          color: Colors.deepOrange,
-          decoration: TextDecoration.underline,
-          decorationColor: Colors.blueAccent,
+    MaterialApp(
+      theme: ThemeData(
+        colorScheme: ColorScheme.fromSwatch(primarySwatch: Colors.teal),
+        textTheme: GoogleFonts.playwriteAuVicGuidesTextTheme(),
+      ),
+      home: Scaffold(
+        appBar: AppBar(title: const Text('My App!')),
+        body: const Center(
+          child: Text('This is some text for my app! \nThis font is not good!'),
         ),
       ),
     ),
