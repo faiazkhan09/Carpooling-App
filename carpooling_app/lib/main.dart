@@ -13,9 +13,11 @@ class MyApp extends StatelessWidget {
       ),
       home: Scaffold(
         appBar: AppBar(title: Text('My App!')),
-        body: Stack(
+        body: Column(
           children: [
+            Spacer(),
             Center(child: Text('This is some text for my new app')),
+            Spacer(),
             Align(
               alignment: AlignmentGeometry.bottomRight,
               child: UserButton(),
